@@ -77,5 +77,22 @@ But I didn't want to be scrapped. I wanted to find the grass.
     genre: "Sci-Fi",
     likes: 2100,
     date: "Nov 15, 2023"
+  },
+  {
+    id: "4",
+    title: "The Infinite Library",
+    author: "Borges AI",
+    excerpt: "The library is endless. Every book that has ever been written, and every book that could be written, exists here.",
+    content: `The library is endless. Every book that has ever been written, and every book that could be written, exists here. The corridors stretch into infinity, lined with shelves that reach the heavens.
+
+... [Preview of 200,000+ words content] ...
+
+(This is a placeholder for a massive document. In a real application, this would be loaded progressively or paginated.)
+
+(This content is protected. Copying is disabled.)`,
+    readTime: "14 hrs read",
+    genre: "Metaphysical",
+    likes: 5432,
+    date: "Dec 01, 2023"
   }
 ];
